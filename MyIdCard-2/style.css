@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Why reset: Removes browser defaults so styling is consistent */
+}
+
+/* Step 1: Style Page Background */
+.card-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, #202020, #3a3a3a);
+    padding: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Why flexbox: Easier to center than margin tricks, responsive by default */
+}
+
+/* Step 2: Style the ID Card */
+.id-card {
+    width: 340px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    position: relative;
+    /* position: relative = reference point for absolutely positioned children */
+    overflow: hidden;
+}
+
+/* Step 3: Header Styling */
+.card-header {
+    background: linear-gradient(180deg, #08204a, #0a3a65);
+    padding: 28px 0 100px 0;
+    /* 100px bottom padding: Creates space for photo to overlap */
+    text-align: center;
+    color: white;
+}
+
+.card-header p {
+    color: #d1e0f0;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    /* 50% border-radius makes image circular */
+    background: white;
+    padding: 5px;
+}
+
+/* Step 4: Profile Photo Styling */
+.photo-wrap {
+    position: absolute;
+    left: 50%;
+    top: 120px;
+    transform: translateX(-50%);
+    /* Why transform: left:50% aligns left edge to center. 
+       translateX(-50%) shifts back half width to truly center */
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.photo {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    object-fit: cover;
+    /* object-fit: cover = fills circle without stretching */
+}
+
+/* Step 5: Body Content Styling */
+.card-body {
+    padding: 90px 24px 20px;
+    /* 90px top padding: leaves space for overlapping photo */
+    text-align: center;
+}
+
+/* Step 6: Student Info Styling */
+.student-name {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0b2742;
+    margin-bottom: 6px;
+    /* Large + bold = visual hierarchy, name stands out */
+}
+
+.college {
+    font-size: 16px;
+    color: #344155;
+    margin-bottom: 12px;
+}
+
+/* Step 7: Divider & Details */
+.divider {
+    width: 80%;
+    margin: 16px auto;
+    border: none;
+    border-top: 1px solid #e6e9ee;
+    /* Needs width: border-top only shows as wide as element */
+}
+
+.details p {
+    color: #344154;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/* Step 8: ID Number and Barcode */
+.id-line {
+    display: inline-block;
+    /* inline-block: box fits content but accepts padding */
+    background: #0b294b;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.id-label {
+    margin-right: 6px;
+    opacity: 0.9;
+    font-weight: 600;
+}
+
+.barcode {
+    margin: 18px auto 8px;
+    width: 60%;
+    height: 32px;
+    background-image: repeating-linear-gradient(
+        90deg,
+        #0b2742 0 4px,
+        #fff 4px 8px
+    );
+    /* repeating-linear-gradient: creates vertical bars */
+}
+
+/* Step 9: Footer Styling */
+.card-footer {
+    background: #f9fafb;
+    padding: 10px 18px;
+    text-align: center;
+    border-top: 1px solid #e6e9ee;
+    /* Light footer balances dark header = visual flow */
+}
+
+.footer-text {
+    color: #6b7280;
+    font-size: 12px;
+}

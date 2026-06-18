@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My College ID Card</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Why external CSS: Separates structure from styling, reusable, easier to maintain -->
+</head>
+<body>
+    <!-- Step 2: Main Container -->
+    <div class="card-container">
+        <!-- Step 3: ID Card Structure -->
+        <div class="id-card">
+            
+            <!-- Step 4: Header Section -->
+            <header class="card-header">
+                <img src="images/logo.png" alt="college logo" class="logo">
+                <p>OU(Autonomous)</p>
+            </header>
+
+            <!-- Step 5: Profile Photo -->
+            <div class="photo-wrap">
+                <img src="images/image.jpg" alt="Profile Photo" class="photo">
+                <!-- alt attribute: Shows text if image fails, helps screen readers -->
+            </div>
+
+            <!-- Step 6: Main Body -->
+            <main class="card-body">
+                
+                <!-- 1. Name Section -->
+                <div class="name-section">
+                    <h2 class="student-name">Humera Hussain</h2>
+                    <p class="college">GDCW Osmania University</p>
+                </div>
+
+                <!-- 2. Divider Line -->
+                <hr class="divider">
+
+                <!-- 3. Details Section -->
+                <div class="details">
+                    <p><strong>Course:</strong> BCA (Bachlor Of Computer Applications)</p>
+                    <p><strong>Birthdate:</strong> 04/11/2005</p>
+                </div>
+
+                <!-- 4. ID Line -->
+                <div class="id-line">
+                    <span class="id-label">ID No.:</span>
+                    <span class="id-value">041121</span>
+                </div>
+
+                <!-- 5. Barcode Section -->
+                <div class="barcode"></div>
+            </main>
+
+            <!-- Step 7: Footer -->
+            <footer class="card-footer">
+                <p class="footer-text">Issued by: School Inc.</p>
+                <!-- Footer: Contains metadata like issuer, adds credibility -->
+            </footer>
+
+        </div>
+    </div>
+</body>
+</html>
+
